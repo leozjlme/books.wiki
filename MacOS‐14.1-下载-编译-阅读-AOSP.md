@@ -64,7 +64,9 @@ function umountAndroid() { hdiutil detach /Volumes/android; }
 brew install diffutils
 ```
 
-[清华AOSP镜像](https://mirrors.tuna.tsinghua.edu.cn/help/AOSP/)文档建议了两种初始化方法，1. 下载初始化包
+[清华AOSP镜像](https://mirrors.tuna.tsinghua.edu.cn/help/AOSP/)文档建议了两种初始化方法
+
+1. 下载初始化包
 2. 直接 `repo init ...`。方法1的好处是能避免`repo init`失败的风险，但是我们现在要编译Android12，所以直接采取第二种方法通过
 `repo init`进行下载。
 
