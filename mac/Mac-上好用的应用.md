@@ -6,19 +6,19 @@
 > The macOS version should >= 10.15, since the project use swiftUI
 
 
-![Itraffic](images/itraffic.png)
+![Itraffic](../images/itraffic.png)
 
 ### 2. [KeyCluCase](https://github.com/Anze/KeyCluCask) 相当好用的快捷键提示工具
 
 > Simple and handy overview of applications shortcuts. Easy to use: just press ⌘ twice and hold to see the list.
 
-![keyclucase](images/keyclucase.png)
+![keyclucase](../images/keyclucase.png)
 
 ### 3. [Hidden](https://github.com/dwarvesf/hidden) 帮助隐藏 Mac Tool Bar 上的图标
 
 > Hidden Bar lets you hide menu bar items to give your Mac a cleaner look.
 
-![Hidden](images/hidden.png)
+![Hidden](../images/hidden.png)
 
 ### 4. [Shorttr](https://shottr.cc/) 截屏工具
 
