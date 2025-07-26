@@ -3,4 +3,4 @@
 - [Mac 常用命令](Mac-常用命令)
   
 ## Android
-- [Mac 编译 OSP](Mac-aosp-build)
+- [MacOS-14.1 下载/编译/阅读 AOSP](Mac-aosp-build)
